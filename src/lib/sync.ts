@@ -84,6 +84,7 @@ export async function syncApplication(
   try {
     const response = await axios.post(
       "http://localhost:3000/api/mock-external/applications",
+      //replace with http://localhost:3000/api/mock-external/applications?fail=true for fail test
       {
         applicationId: application.id,
         reference: application.reference,
